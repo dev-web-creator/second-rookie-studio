@@ -27,66 +27,71 @@
     </section>
 
     <section class="card services fade-in">
-      <div class="custom-tabs-container">
-        <div class="tabs-header">
-          <button class="tab-btn active" data-tab="services">ご提供サービス</button>
-          <button class="tab-btn" data-tab="apps">開発済みアプリ（無料）</button>
-        </div>
-        
-        <div id="services" class="tab-content active">
-          <p class="section-lead">意志力に頼らず続く「仕組み」で、人生やプロジェクトを整え、次の一歩を軽くします。</p>
-          <div class="service-grid">
-        <article class="service-card">
-          <h3 class="service-card__title">LP制作サービス</h3>
-          <p class="service-card__text">あなたの強みや価値を「仕組み」として言語化し、成果につながるLPを制作します。</p>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLScovr9gF9GAVM6G-5uzWadmtajU0RSeWJ_3-DJhabNzbEhsBA/viewform" target="_blank" rel="noopener noreferrer" class="service-btn service-btn--primary">お問い合わせフォームへ</a>
-        </article>
-        <article class="service-card">
-          <h3 class="service-card__title">イベント・プロジェクト特設サイト構築</h3>
-          <p class="service-card__text">同窓会や社内イベント、期間限定のプロジェクトなど、大切な企画の準備を控えている方へ。長文のメッセージや散らばりがちな情報を、一つのWebページに美しく集約した「デジタル案内状」を作成しませんか？参加者の期待感を高める魅力的な特設サイトを、スピーディーかつ低コストで構築。あなたの企画をスマートに仕組み化します。</p>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLScovr9gF9GAVM6G-5uzWadmtajU0RSeWJ_3-DJhabNzbEhsBA/viewform" target="_blank" rel="noopener noreferrer" class="service-btn service-btn--primary">お問い合わせフォームへ</a>
-        </article>
-        <article class="service-card">
-          <h3 class="service-card__title">生活習慣・ルーティン継続シート</h3>
-          <p class="service-card__note">noteで販売中</p>
-          <p class="service-card__text">意志力に頼らず、理想の生活を自動化するための管理シート。習慣化のハードルを極限まで下げる仕組みを提供します。</p>
-          <a href="https://note.com/bonjin_consul/n/n1c3a15361427" target="_blank" rel="noopener noreferrer" class="service-btn service-btn--outline">noteで詳細を見る</a>
-        </article>
-        <article class="service-card service-card--soon">
-          <h3 class="service-card__title">お金の人生設計シート</h3>
-          <p class="service-card__soon-label">準備中</p>
-          <p class="service-card__text">将来の不安を数字で可視化し、攻めの家計管理を実現するための仕組み。</p>
-          <button type="button" class="service-btn service-btn--disabled" disabled aria-label="お金の人生設計シートは準備中です">Coming Soon</button>
-        </article>
-      </div>
+      <div class="tabs-header">
+        <button class="tab-btn active" data-tab="tab-services">
+          <svg class="tab-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          ご提供サービス
+        </button>
+        <button class="tab-btn" data-tab="tab-apps">
+          <svg class="tab-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          開発済みアプリ<span class="tab-badge">無料</span>
+        </button>
       </div>
 
-      <div id="apps" class="tab-content">
-        <p class="section-lead">日常の面倒な作業をワンクリックで解決する、自作の便利ツール群です。<br>どなたでも無料で使い放題。今後もどんどんストックしていきます！</p>
-        <div class="apps-grid">
-          
-          <article class="app-card">
-            <div class="app-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-                <polyline points="10 9 9 9 8 9"></polyline>
-              </svg>
-            </div>
-            <div class="app-card__content">
-              <h3 class="app-card__title">JPEG to PDF Converter</h3>
-              <p class="app-card__desc">複数枚の画像(JPEG/PNG)を、ブラウザ上で瞬時に1つのPDFに結合。<br>サーバー送信なしで安全・高速に処理します。</p>
-            </div>
-            <a href="https://second-rookie-studio.com/pdf-converter/" target="_blank" rel="noopener noreferrer" class="app-btn">
-              ツールを開く
-              <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-            </a>
+      <!-- サービスタブ -->
+      <div id="tab-services" class="tab-panel active">
+        <p class="section-lead">意志力に頼らず続く「仕組み」で、人生やプロジェクトを整え、次の一歩を軽くします。</p>
+        <div class="service-grid">
+          <article class="service-card">
+            <h3 class="service-card__title">LP制作サービス</h3>
+            <p class="service-card__text">あなたの強みや価値を「仕組み」として言語化し、成果につながるLPを制作します。</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScovr9gF9GAVM6G-5uzWadmtajU0RSeWJ_3-DJhabNzbEhsBA/viewform" target="_blank" rel="noopener noreferrer" class="service-btn service-btn--primary">お問い合わせフォームへ</a>
           </article>
-          
+          <article class="service-card">
+            <h3 class="service-card__title">イベント・プロジェクト特設サイト構築</h3>
+            <p class="service-card__text">同窓会や社内イベント、期間限定のプロジェクトなど、大切な企画の準備を控えている方へ。長文のメッセージや散らばりがちな情報を、一つのWebページに美しく集約した「デジタル案内状」を作成しませんか？参加者の期待感を高める魅力的な特設サイトを、スピーディーかつ低コストで構築。あなたの企画をスマートに仕組み化します。</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScovr9gF9GAVM6G-5uzWadmtajU0RSeWJ_3-DJhabNzbEhsBA/viewform" target="_blank" rel="noopener noreferrer" class="service-btn service-btn--primary">お問い合わせフォームへ</a>
+          </article>
+          <article class="service-card">
+            <h3 class="service-card__title">生活習慣・ルーティン継続シート</h3>
+            <p class="service-card__note">noteで販売中</p>
+            <p class="service-card__text">意志力に頼らず、理想の生活を自動化するための管理シート。習慣化のハードルを極限まで下げる仕組みを提供します。</p>
+            <a href="https://note.com/bonjin_consul/n/n1c3a15361427" target="_blank" rel="noopener noreferrer" class="service-btn service-btn--outline">noteで詳細を見る</a>
+          </article>
+          <article class="service-card service-card--soon">
+            <h3 class="service-card__title">お金の人生設計シート</h3>
+            <p class="service-card__soon-label">準備中</p>
+            <p class="service-card__text">将来の不安を数字で可視化し、攻めの家計管理を実現するための仕組み。</p>
+            <button type="button" class="service-btn service-btn--disabled" disabled aria-label="お金の人生設計シートは準備中です">Coming Soon</button>
+          </article>
         </div>
       </div>
+
+      <!-- アプリタブ -->
+      <div id="tab-apps" class="tab-panel">
+        <p class="section-lead">日常の面倒な作業をワンクリックで解決する、自作の便利ツール群です。<br>どなたでも無料で使い放題。今後もどんどんストックしていきます！</p>
+        <div class="apps-grid">
+          <a href="https://second-rookie-studio.com/pdf-converter/" class="app-card" target="_blank" rel="noopener noreferrer">
+            <div class="app-card__header">
+              <div class="app-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <span class="app-card__badge">FREE</span>
+            </div>
+            <h3 class="app-card__title">JPEG to PDF Converter</h3>
+            <p class="app-card__desc">複数枚の画像(JPEG/PNG)を、ブラウザ上で瞬時に1つのPDFに結合。サーバー送信なしで安全・高速に処理します。</p>
+            <span class="app-card__link">
+              ツールを開く
+              <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </span>
+          </a>
+          <!-- 今後追加するアプリはここにapp-cardを追加するだけ -->
+        </div>
       </div>
     </section>
 
@@ -133,18 +138,13 @@
 
     elements.forEach((el) => observer.observe(el));
 
-    // Tab switching logic
-    const tabBtns = document.querySelectorAll('.tab-btn');
-    const tabContents = document.querySelectorAll('.tab-content');
-
-    tabBtns.forEach(btn => {
+    // Tab switching
+    document.querySelectorAll('.tab-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        tabBtns.forEach(b => b.classList.remove('active'));
-        tabContents.forEach(c => c.classList.remove('active'));
-        
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
         btn.classList.add('active');
-        const targetId = btn.getAttribute('data-tab');
-        document.getElementById(targetId).classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
       });
     });
   </script>
