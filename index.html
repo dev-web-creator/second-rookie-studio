@@ -27,9 +27,15 @@
     </section>
 
     <section class="card services fade-in">
-      <h2>サービス</h2>
-      <p class="section-lead">意志力に頼らず続く「仕組み」で、人生やプロジェクトを整え、次の一歩を軽くします。</p>
-      <div class="service-grid">
+      <div class="custom-tabs-container">
+        <div class="tabs-header">
+          <button class="tab-btn active" data-tab="services">ご提供サービス</button>
+          <button class="tab-btn" data-tab="apps">開発済みアプリ（無料）</button>
+        </div>
+        
+        <div id="services" class="tab-content active">
+          <p class="section-lead">意志力に頼らず続く「仕組み」で、人生やプロジェクトを整え、次の一歩を軽くします。</p>
+          <div class="service-grid">
         <article class="service-card">
           <h3 class="service-card__title">LP制作サービス</h3>
           <p class="service-card__text">あなたの強みや価値を「仕組み」として言語化し、成果につながるLPを制作します。</p>
@@ -52,6 +58,35 @@
           <p class="service-card__text">将来の不安を数字で可視化し、攻めの家計管理を実現するための仕組み。</p>
           <button type="button" class="service-btn service-btn--disabled" disabled aria-label="お金の人生設計シートは準備中です">Coming Soon</button>
         </article>
+      </div>
+      </div>
+
+      <div id="apps" class="tab-content">
+        <p class="section-lead">日常の面倒な作業をワンクリックで解決する、自作の便利ツール群です。<br>どなたでも無料で使い放題。今後もどんどんストックしていきます！</p>
+        <div class="apps-grid">
+          
+          <article class="app-card">
+            <div class="app-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </div>
+            <div class="app-card__content">
+              <h3 class="app-card__title">JPEG to PDF Converter</h3>
+              <p class="app-card__desc">複数枚の画像(JPEG/PNG)を、ブラウザ上で瞬時に1つのPDFに結合。<br>サーバー送信なしで安全・高速に処理します。</p>
+            </div>
+            <a href="https://second-rookie-studio.com/pdf-converter/" target="_blank" rel="noopener noreferrer" class="app-btn">
+              ツールを開く
+              <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+          
+        </div>
+      </div>
       </div>
     </section>
 
@@ -97,6 +132,21 @@
     });
 
     elements.forEach((el) => observer.observe(el));
+
+    // Tab switching logic
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabContents = document.querySelectorAll('.tab-content');
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        tabContents.forEach(c => c.classList.remove('active'));
+        
+        btn.classList.add('active');
+        const targetId = btn.getAttribute('data-tab');
+        document.getElementById(targetId).classList.add('active');
+      });
+    });
   </script>
 </body>
 </html>
