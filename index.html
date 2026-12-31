@@ -26,7 +26,7 @@
       <p>個人で活動するWeb制作・仕組みづくりのためのブランド名です。<br>異なる領域に挑戦し続ける「二度目のルーキー」として、<br>個人でWeb制作と仕組みづくりの支援を行うブランドです。</p>
     </section>
 
-    <section class="card services fade-in">
+    <section class="card services fade-in" id="tabs">
       <div class="tabs-header">
         <button class="tab-btn active" data-tab="tab-services">
           <svg class="tab-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
@@ -71,7 +71,7 @@
       <div id="tab-apps" class="tab-panel">
         <p class="section-lead">日常の面倒な作業をワンクリックで解決する、自作の便利ツール群です。<br>どなたでも無料で使い放題。今後もどんどんストックしていきます！</p>
         <div class="apps-grid">
-          <a href="https://second-rookie-studio.com/pdf-converter/" class="app-card" target="_blank" rel="noopener noreferrer">
+          <a href="/pdf-converter/" class="app-card">
             <div class="app-card__header">
               <div class="app-card__icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -90,7 +90,7 @@
               <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </span>
           </a>
-          <a href="https://second-rookie-studio.com/invoice-maker/" class="app-card" target="_blank" rel="noopener noreferrer">
+          <a href="/invoice-maker/" class="app-card">
             <div class="app-card__header">
               <div class="app-card__icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -158,14 +158,31 @@
     elements.forEach((el) => observer.observe(el));
 
     // Tab switching
+    // URL の #apps で「開発済みアプリ」タブを開く（ツールから戻ったときもアプリの一覧に戻れる）
+    const TAB_HASH = { 'tab-services': '', 'tab-apps': '#apps' };
+
+    function activateTab(tabId) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === tabId));
+    }
+
     document.querySelectorAll('.tab-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-        btn.classList.add('active');
-        document.getElementById(btn.dataset.tab).classList.add('active');
+        activateTab(btn.dataset.tab);
+        history.replaceState(null, '', location.pathname + location.search + TAB_HASH[btn.dataset.tab]);
       });
     });
+
+    function openTabFromHash() {
+      if (location.hash !== '#apps') return;
+      activateTab('tab-apps');
+      const tabs = document.getElementById('tabs');
+      tabs.classList.add('show');
+      tabs.scrollIntoView({ block: 'start' });
+    }
+
+    openTabFromHash();
+    window.addEventListener('hashchange', openTabFromHash);
   </script>
 </body>
 </html>

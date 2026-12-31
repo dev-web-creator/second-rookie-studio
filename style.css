@@ -164,6 +164,7 @@ p + p {
   padding: clamp(32px, 4.5vw, 48px);
   background: linear-gradient(165deg, #ecf4ee 0%, #ffffff 42%);
   border-color: #cfe0cf;
+  scroll-margin-top: 16px;
 }
 
 .card.services:hover {
