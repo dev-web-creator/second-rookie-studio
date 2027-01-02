@@ -3,186 +3,233 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Second Rookie Studio</title>
+  <title>Second Rookie Studio | 無料ツールとWeb制作</title>
+  <meta name="description" content="請求書の作成や画像のPDF化など、いつものPC作業を手早く終わらせる無料Webツール。LP・特設サイトの制作も受け付けています。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Second Rookie Studio">
+  <meta property="og:description" content="請求書の作成や画像のPDF化など、いつものPC作業を手早く終わらせる無料Webツール。LP・特設サイトの制作も受け付けています。">
+  <meta property="og:url" content="https://second-rookie-studio.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://second-rookie-studio.com/images/og.png">
+  <link rel="icon" type="image/png" href="images/mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header fade-in">
-    <div class="header-bar">
-      <img src="images/logo.png" alt="" class="site-logo" width="160" height="160" decoding="async">
-      <span class="logo-wordmark">Second Rookie Studio</span>
+  <a class="skip-link" href="#main">本文へ移動</a>
+
+  <header class="site-bar">
+    <div class="wrap site-bar__inner">
+      <a class="brand" href="/">
+        <img src="images/mark.png" alt="" width="24" height="30">
+        <span>Second Rookie Studio</span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内メニュー">
+        <a href="#apps">無料ツール</a>
+        <a href="#services">サービス</a>
+        <a href="#about">プロフィール</a>
+      </nav>
+      <a class="btn btn--primary btn--small" href="#contact">相談する</a>
     </div>
   </header>
-  <main class="container">
-    <section class="card hero fade-in">
-      <p class="hero-tagline">人生もプロジェクトも、仕組みで整え、加速する。</p>
-      <h1>これから広げていきたい事業に、<br>シンプルな仕組みを。</h1>
-      <p>Web制作と、お金の流れを自分で管理できる仕組みづくりをサポートしています。</p>
-      <p>LP・特設サイト、習慣・家計の仕組みづくりを通じて、<br>事業運営と個人の選択を、シンプルに整えます。</p>
-    </section>
 
-    <section class="card fade-in">
-      <h2>Second Rookie Studio</h2>
-      <p>個人で活動するWeb制作・仕組みづくりのためのブランド名です。<br>異なる領域に挑戦し続ける「二度目のルーキー」として、<br>個人でWeb制作と仕組みづくりの支援を行うブランドです。</p>
-    </section>
-
-    <section class="card services fade-in" id="tabs">
-      <div class="tabs-header">
-        <button class="tab-btn active" data-tab="tab-services">
-          <svg class="tab-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-          ご提供サービス
-        </button>
-        <button class="tab-btn" data-tab="tab-apps">
-          <svg class="tab-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-          開発済みアプリ<span class="tab-badge">無料</span>
-        </button>
-      </div>
-
-      <!-- サービスタブ -->
-      <div id="tab-services" class="tab-panel active">
-        <p class="section-lead">意志力に頼らず続く「仕組み」で、人生やプロジェクトを整え、次の一歩を軽くします。</p>
-        <div class="service-grid">
-          <article class="service-card">
-            <h3 class="service-card__title">LP制作サービス</h3>
-            <p class="service-card__text">あなたの強みや価値を「仕組み」として言語化し、成果につながるLPを制作します。</p>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLScovr9gF9GAVM6G-5uzWadmtajU0RSeWJ_3-DJhabNzbEhsBA/viewform" target="_blank" rel="noopener noreferrer" class="service-btn service-btn--primary">お問い合わせフォームへ</a>
-          </article>
-          <article class="service-card">
-            <h3 class="service-card__title">イベント・プロジェクト特設サイト構築</h3>
-            <p class="service-card__text">同窓会や社内イベント、期間限定のプロジェクトなど、大切な企画の準備を控えている方へ。長文のメッセージや散らばりがちな情報を、一つのWebページに美しく集約した「デジタル案内状」を作成しませんか？参加者の期待感を高める魅力的な特設サイトを、スピーディーかつ低コストで構築。あなたの企画をスマートに仕組み化します。</p>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLScovr9gF9GAVM6G-5uzWadmtajU0RSeWJ_3-DJhabNzbEhsBA/viewform" target="_blank" rel="noopener noreferrer" class="service-btn service-btn--primary">お問い合わせフォームへ</a>
-          </article>
-          <article class="service-card">
-            <h3 class="service-card__title">生活習慣・ルーティン継続シート</h3>
-            <p class="service-card__note">noteで販売中</p>
-            <p class="service-card__text">意志力に頼らず、理想の生活を自動化するための管理シート。習慣化のハードルを極限まで下げる仕組みを提供します。</p>
-            <a href="https://note.com/bonjin_consul/n/n1c3a15361427" target="_blank" rel="noopener noreferrer" class="service-btn service-btn--outline">noteで詳細を見る</a>
-          </article>
-          <article class="service-card service-card--soon">
-            <h3 class="service-card__title">お金の人生設計シート</h3>
-            <p class="service-card__soon-label">準備中</p>
-            <p class="service-card__text">将来の不安を数字で可視化し、攻めの家計管理を実現するための仕組み。</p>
-            <button type="button" class="service-btn service-btn--disabled" disabled aria-label="お金の人生設計シートは準備中です">Coming Soon</button>
-          </article>
+  <main id="main">
+    <section class="wrap hero">
+      <div class="hero__copy">
+        <h1><span>請求書も、</span><span>PDF化も。</span><br><span>いつもの</span><span>PC作業を、</span><br><span>もっと手早く。</span></h1>
+        <p class="hero__lead">くり返しの作業を短い時間で終わらせる、無料のWebツールを公開しています。</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#apps">無料ツールを使う</a>
+          <a class="btn btn--outline" href="#contact">制作を相談する</a>
+        </div>
+        <div class="tasks">
+          <p id="tasks-title">こんな作業に使えます</p>
+          <ul aria-labelledby="tasks-title">
+            <li><a href="/invoice-maker/">請求書を作る</a></li>
+            <li><a href="/invoice-maker/">立替金を分けて請求する</a></li>
+            <li><a href="/pdf-converter/">写真を1つのPDFにする</a></li>
+            <li><a href="/pdf-converter/">iPhoneの写真をPDFにする</a></li>
+            <li><a href="/pdf-converter/">画像を並べて印刷用にする</a></li>
+          </ul>
         </div>
       </div>
+      <!-- ノートPCで請求書を書き、写真をPDFにまとめている場面 -->
+      <svg class="desk" viewBox="0 0 600 420" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d3ebdb"/><stop offset="1" stop-color="#8fc7a6"/></linearGradient>
+          <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef2ef"/><stop offset="1" stop-color="#b9c7be"/></linearGradient>
+          <filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#173a2a" flood-opacity=".2"/></filter>
+          <clipPath id="screen"><rect x="62" y="34" width="476" height="306" rx="8"/></clipPath>
+        </defs>
 
-      <!-- アプリタブ -->
-      <div id="tab-apps" class="tab-panel">
-        <p class="section-lead">日常の面倒な作業をワンクリックで解決する、自作の便利ツール群です。<br>どなたでも無料で使い放題。今後もどんどんストックしていきます！</p>
-        <div class="apps-grid">
-          <a href="/pdf-converter/" class="app-card">
-            <div class="app-card__header">
-              <div class="app-card__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-                  <polyline points="14 2 14 8 20 8"/>
-                  <line x1="16" y1="13" x2="8" y2="13"/>
-                  <line x1="16" y1="17" x2="8" y2="17"/>
-                </svg>
-              </div>
-              <span class="app-card__badge">FREE</span>
-            </div>
-            <h3 class="app-card__title">Image to PDF</h3>
-            <p class="app-card__desc">JPEG・PNG・iPhoneの写真(HEIC)などを、1つのPDFにまとめます。用紙サイズ・向き・余白・1ページの枚数を選べて、回転や並べ替えも。画像はサーバーに送信されません。</p>
-            <span class="app-card__link">
-              ツールを開く
-              <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </span>
-          </a>
-          <a href="/invoice-maker/" class="app-card">
-            <div class="app-card__header">
-              <div class="app-card__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/>
-                  <line x1="14" y1="8" x2="8" y2="8"/>
-                  <line x1="16" y1="12" x2="8" y2="12"/>
-                  <line x1="13" y1="16" x2="8" y2="16"/>
-                </svg>
-              </div>
-              <span class="app-card__badge">FREE</span>
-            </div>
-            <h3 class="app-card__title">Invoice Maker</h3>
-            <p class="app-card__desc">立替金も分けて書ける請求書を、ブラウザだけで作成してワンクリックでPDFに。色とレイアウトを選べて、入力内容はサーバーに送信されません。</p>
-            <span class="app-card__link">
-              ツールを開く
-              <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </span>
-          </a>
-          <!-- 今後追加するアプリはここにapp-cardを追加するだけ -->
+        <ellipse cx="300" cy="386" rx="270" ry="9" fill="#22543d" opacity=".1"/>
+        <rect x="50" y="22" width="500" height="334" rx="18" fill="#1c3528"/>
+        <rect x="62" y="34" width="476" height="306" rx="8" fill="url(#wall)"/>
+        <path d="M14 356H586V362C586 374 576 380 562 380H38C24 380 14 374 14 362Z" fill="url(#base)"/>
+        <path d="M250 356H350C350 362 346 365 340 365H260C254 365 250 362 250 356Z" fill="#a3b4a9"/>
+
+        <g clip-path="url(#screen)">
+          <g filter="url(#lift)">
+            <rect x="82" y="56" width="214" height="196" rx="10" fill="#fff"/>
+            <text x="98" y="80" class="desk__label">写真をPDFに</text>
+            <g class="desk__photos">
+              <g><rect x="98" y="94" width="58" height="62" rx="5" fill="#bfe0ea"/><path d="M98 142L116 120L130 136L140 126L156 144V151A5 5 0 0 1 151 156H103A5 5 0 0 1 98 151Z" fill="#3f8f79"/><circle cx="142" cy="108" r="5" fill="#fff"/></g>
+              <g><rect x="162" y="94" width="58" height="62" rx="5" fill="#f5d9a8"/><path d="M162 134Q191 116 220 134V151A5 5 0 0 1 215 156H167A5 5 0 0 1 162 151Z" fill="#d98e4a"/><circle cx="191" cy="114" r="8" fill="#fff"/></g>
+              <g><rect x="98" y="162" width="58" height="62" rx="5" fill="#d9e6c3"/><path d="M127 212V184M127 196Q112 194 112 180Q127 180 127 196M127 190Q142 188 142 174Q127 174 127 190" stroke="#4f8a4a" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+            </g>
+          </g>
+          <g filter="url(#lift)">
+            <rect x="238" y="92" width="280" height="230" rx="10" fill="#fff"/>
+            <text x="256" y="118" class="desk__label">請求書を作る</text>
+            <rect x="256" y="132" width="244" height="26" rx="5" fill="#2f855a"/>
+            <text x="268" y="150" class="desk__band">ご請求金額</text>
+            <text x="488" y="150" text-anchor="end" class="desk__band desk__total">¥41,500</text>
+            <g fill="#dfe8e1"><rect x="256" y="176" width="244" height="1"/><rect x="256" y="204" width="244" height="1"/><rect x="256" y="232" width="244" height="1"/><rect x="256" y="260" width="244" height="1"/></g>
+            <g fill="#8da396">
+              <rect class="desk__type t1" x="256" y="186" width="104" height="8" rx="4"/><rect class="desk__type t1" x="452" y="186" width="48" height="8" rx="4"/>
+              <rect class="desk__type t2" x="256" y="214" width="136" height="8" rx="4"/><rect class="desk__type t2" x="460" y="214" width="40" height="8" rx="4"/>
+              <rect class="desk__type t3" x="256" y="242" width="84" height="8" rx="4"/><rect class="desk__type t3" x="456" y="242" width="44" height="8" rx="4"/>
+            </g>
+            <g class="desk__save"><rect x="398" y="276" width="102" height="32" rx="16" fill="#22543d"/><text x="449" y="297" text-anchor="middle" class="desk__band">PDFで保存</text></g>
+          </g>
+        </g>
+
+        <g class="desk__file" filter="url(#lift)">
+          <rect x="462" y="2" width="130" height="58" rx="12" fill="#fff"/>
+          <path d="M478 14H494L502 22V48H478Z" fill="#e6f4ea" stroke="#2f855a" stroke-width="2" stroke-linejoin="round"/>
+          <text x="512" y="28" class="desk__label">請求書.pdf</text>
+          <text x="512" y="45" class="desk__sub">保存しました</text>
+        </g>
+        <path class="desk__cursor" d="M0 0V25L6.500 19L11 29L15.500 27L11 17.500H20Z" fill="#1c3528" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+      </svg>
+    </section>
+
+    <section class="wrap section" id="apps" aria-labelledby="apps-title">
+      <div class="section__head">
+        <h2 id="apps-title">無料ツール</h2>
+        <p>ブラウザで開いて、そのまま使えます。画像や入力内容はサーバーに送信されません。</p>
+      </div>
+      <div class="tools">
+        <a href="/pdf-converter/" class="tool">
+          <span class="tool__shot"><img src="images/tool-image-to-pdf.webp" alt="" width="800" height="600"></span>
+          <span class="tool__body">
+            <span class="tool__name">Image to PDF</span>
+            <strong class="tool__title">画像を1つのPDFにまとめる</strong>
+            <span class="tool__desc">JPEG・PNG・iPhoneの写真（HEIC）に対応。用紙サイズや余白、1ページの枚数を選べて、回転や並べ替えもできます。</span>
+            <span class="tool__go">画像をPDFにする<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </span>
+        </a>
+        <a href="/invoice-maker/" class="tool">
+          <span class="tool__shot"><img src="images/tool-invoice-maker.webp" alt="" width="643" height="402"></span>
+          <span class="tool__body">
+            <span class="tool__name">Invoice Maker</span>
+            <strong class="tool__title">請求書を作ってPDFで保存する</strong>
+            <span class="tool__desc">立替金も分けて書ける請求書ツール。色とレイアウトを選んで、ワンクリックでPDFにできます。</span>
+            <span class="tool__go">請求書を作る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </span>
+        </a>
+        <!-- 今後追加するツールはここに .tool を追加するだけ -->
+      </div>
+    </section>
+
+    <section class="band" id="services" aria-labelledby="services-title">
+      <div class="wrap section">
+        <div class="section__head">
+          <h2 id="services-title">サービス</h2>
+          <p>Webサイトの制作と、毎日の管理に使えるシートを提供しています。</p>
+        </div>
+
+        <div class="service-group">
+          <h3 class="service-group__title">Web制作を頼む</h3>
+          <div class="service-group__items">
+            <article class="service">
+              <h4>LP制作</h4>
+              <p>あなたの強みや価値を言語化し、成果につながるLPを制作します。</p>
+            </article>
+            <article class="service">
+              <h4>イベント・プロジェクト特設サイト</h4>
+              <p>同窓会、社内イベント、期間限定の企画に。散らばりがちな情報を1ページに集めた「デジタル案内状」を、スピーディーかつ低コストで作ります。</p>
+            </article>
+            <a class="btn btn--primary" href="#contact">制作を相談する</a>
+          </div>
+        </div>
+
+        <div class="service-group">
+          <h3 class="service-group__title">管理シートを使う</h3>
+          <div class="service-group__items">
+            <article class="service">
+              <h4>生活習慣・ルーティン継続シート</h4>
+              <p>習慣化のハードルを極限まで下げて、理想の生活を自動化するための管理シートです。</p>
+              <a class="text-link" href="https://note.com/bonjin_consul/n/n1c3a15361427" target="_blank" rel="noopener noreferrer">noteで詳細を見る<span class="visually-hidden">（新しいタブで開きます）</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L18 6M10 6h8v8"/></svg></a>
+            </article>
+            <article class="service">
+              <h4>お金の人生設計シート<span class="status">準備中</span></h4>
+              <p>将来の不安を数字で可視化し、攻めの家計管理を実現するためのシートです。</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="card highlight fade-in">
-      <h2>「わからないまま進む」をなくします。</h2>
-      <p>制作前の認識合わせを徹底し、<br>完成後のズレを防ぎます。</p>
-      <p>ご希望に応じて制作工程も共有し、<br>理解を深めながら進めることが可能です。</p>
+    <section class="wrap section first-time" aria-labelledby="first-title">
+      <div>
+        <h2 id="first-title">はじめての依頼でも、<br>わからないまま進めません。</h2>
+        <ul class="worries">
+          <li>何を依頼すればいいかわからない</li>
+          <li>制作会社への依頼に不安がある</li>
+          <li>知識がなく、一歩踏み出しづらい</li>
+        </ul>
+        <p>そんな方の最初の一歩を、丁寧にサポートします。</p>
+      </div>
+      <dl class="promises">
+        <div>
+          <dt>作る前に、認識を合わせます</dt>
+          <dd>制作前の認識合わせを徹底し、完成後のズレを防ぎます。</dd>
+        </div>
+        <div>
+          <dt>制作の途中もお見せします</dt>
+          <dd>ご希望に応じて制作工程を共有します。理解を深めながら進められます。</dd>
+        </div>
+        <div>
+          <dt>発注が、学びになります</dt>
+          <dd>工程を知ることで知識が積み重なり、次の意思決定や挑戦につながります。</dd>
+        </div>
+      </dl>
     </section>
 
-    <section class="card fade-in">
-      <h2>こんな方へ</h2>
-      <p>・何を依頼すればいいかわからない<br>・制作会社への依頼に不安がある<br>・知識がなく、一歩踏み出しづらい</p>
-      <p>最初の一歩を、丁寧にサポートします。</p>
+    <section class="band" id="about" aria-labelledby="about-title">
+      <div class="wrap section about">
+        <h2 id="about-title">プロフィール</h2>
+        <div>
+          <p>慶應義塾大学を卒業後、総合人材サービス企業で約5年間、営業活動と数値管理、組織の立ち上げを経験。現在はITコンサルタントとして勤務しながら、個人でWeb制作と仕組みづくりを支援しています。</p>
+          <p>Second Rookie Studioは、異なる領域に挑戦し続ける「二度目のルーキー」という意味を込めた、個人のブランドです。</p>
+        </div>
+      </div>
     </section>
 
-    <section class="card highlight fade-in">
-      <h2>発注が、学びになる設計です。</h2>
-      <p>制作工程の共有を通じて理解が深まり、<br>手応えとともに知識が積み重なります。</p>
-      <p>その経験が、次の意思決定や挑戦につながる状態をつくります。</p>
-    </section>
-
-    <section class="card fade-in">
-      <h2>プロフィール</h2>
-      <p>慶應義塾大学卒業後、<br>総合人材サービス企業にて営業職に従事。<br>約5年間、<br>営業活動および数値管理、組織立ち上げを経験。<br>現在はITコンサルタントとして勤務しながら、<br>個人でWeb制作および仕組みづくりの支援を行っています。</p>
-    </section>
-
-    <section class="card contact fade-in">
-      <p>まずはご相談からでも大丈夫です。<br>小さなことでも、お気軽にご連絡ください。</p>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLScovr9gF9GAVM6G-5uzWadmtajU0RSeWJ_3-DJhabNzbEhsBA/viewform" target="_blank" rel="noopener noreferrer" class="contact-button">相談してみる</a>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__inner">
+        <div>
+          <h2 id="contact-title">まずはご相談からでも大丈夫です。</h2>
+          <p>小さなことでも、お気軽にご連絡ください。</p>
+        </div>
+        <div class="contact__action">
+          <a class="btn btn--light" href="https://docs.google.com/forms/d/e/1FAIpQLScovr9gF9GAVM6G-5uzWadmtajU0RSeWJ_3-DJhabNzbEhsBA/viewform" target="_blank" rel="noopener noreferrer">相談フォームを開く</a>
+          <p>Googleフォームが新しいタブで開きます</p>
+        </div>
+      </div>
     </section>
   </main>
-  <script>
-    const elements = document.querySelectorAll(".fade-in");
 
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("show");
-        }
-      });
-    }, {
-      threshold: 0.1
-    });
-
-    elements.forEach((el) => observer.observe(el));
-
-    // Tab switching
-    // URL の #apps で「開発済みアプリ」タブを開く（ツールから戻ったときもアプリの一覧に戻れる）
-    const TAB_HASH = { 'tab-services': '', 'tab-apps': '#apps' };
-
-    function activateTab(tabId) {
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
-      document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === tabId));
-    }
-
-    document.querySelectorAll('.tab-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        activateTab(btn.dataset.tab);
-        history.replaceState(null, '', location.pathname + location.search + TAB_HASH[btn.dataset.tab]);
-      });
-    });
-
-    function openTabFromHash() {
-      if (location.hash !== '#apps') return;
-      activateTab('tab-apps');
-      const tabs = document.getElementById('tabs');
-      tabs.classList.add('show');
-      tabs.scrollIntoView({ block: 'start' });
-    }
-
-    openTabFromHash();
-    window.addEventListener('hashchange', openTabFromHash);
-  </script>
+  <footer class="wrap site-footer">
+    <span>Second Rookie Studio</span>
+    <nav aria-label="フッター">
+      <a href="/pdf-converter/">Image to PDF</a>
+      <a href="/invoice-maker/">Invoice Maker</a>
+      <a href="#services">サービス</a>
+    </nav>
+  </footer>
 </body>
 </html>
