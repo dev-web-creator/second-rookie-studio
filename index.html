@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
   <!-- style.css を変更したら v の値も変える（古いCSSがブラウザに残って崩れるのを防ぐ） -->
-  <link rel="stylesheet" href="style.css?v=20270102">
+  <link rel="stylesheet" href="style.css?v=20270102b">
 </head>
 <body>
   <a class="skip-link" href="#main">本文へ移動</a>
@@ -29,7 +29,7 @@
       </a>
       <nav class="site-nav" aria-label="ページ内メニュー">
         <a href="#apps">無料ツール</a>
-        <a href="#services">サービス</a>
+        <a href="#services">Web制作</a>
         <a href="#about">プロフィール</a>
       </nav>
       <a class="btn btn--primary btn--small" href="#contact">相談する</a>
@@ -40,10 +40,10 @@
     <section class="wrap hero">
       <div class="hero__copy">
         <h1><span>請求書も、</span><span>PDF化も。</span><br><span>いつもの</span><span>PC作業を、</span><br><span>もっと手早く。</span></h1>
-        <p class="hero__lead">くり返しの作業を短い時間で終わらせる、無料のWebツールを公開しています。</p>
+        <p class="hero__lead">くり返しの作業を短い時間で終わらせる、無料のWebツールを公開しています。LPや特設サイトの制作もご依頼いただけます。</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#apps">無料ツールを使う</a>
-          <a class="btn btn--outline" href="#contact">制作を相談する</a>
+          <a class="btn btn--outline" href="#services">Web制作を依頼する</a>
         </div>
         <div class="tasks">
           <p id="tasks-title">こんな作業に使えます</p>
@@ -133,81 +133,105 @@
         </a>
         <!-- 今後追加するツールはここに .tool を追加するだけ -->
       </div>
+
+      <div class="sheets">
+        <h3 class="sheets__title">毎日の管理に使えるシート</h3>
+        <a class="sheet" href="https://note.com/bonjin_consul/n/n1c3a15361427" target="_blank" rel="noopener noreferrer">
+          <svg class="sheet__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="9" width="34" height="32" rx="5"/><path d="M7 18H41M16 5V12M32 5V12M15 29L21 35L33 24"/></svg>
+          <span>
+            <strong>生活習慣・ルーティン継続シート</strong><span class="status status--sale">noteで販売中</span>
+            <span class="sheet__desc">習慣化のハードルを極限まで下げて、理想の生活を自動化するためのシートです。</span>
+            <span class="text-link">noteで詳細を見る<span class="visually-hidden">（新しいタブで開きます）</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L18 6M10 6h8v8"/></svg></span>
+          </span>
+        </a>
+        <div class="sheet sheet--soon">
+          <svg class="sheet__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 7V41H41M15 33V27M24 33V20M33 33V12"/></svg>
+          <span>
+            <strong>お金の人生設計シート</strong><span class="status">準備中</span>
+            <span class="sheet__desc">将来の不安を数字で可視化し、攻めの家計管理を実現するためのシートです。</span>
+          </span>
+        </div>
+      </div>
     </section>
 
     <section class="band" id="services" aria-labelledby="services-title">
       <div class="wrap section">
         <div class="section__head">
-          <h2 id="services-title">サービス</h2>
-          <p>Webサイトの制作と、毎日の管理に使えるシートを提供しています。</p>
+          <h2 id="services-title">Web制作のご依頼</h2>
+          <p>「自分のサイトが必要になった」という方へ。LPとイベント特設サイトの制作を受け付けています。</p>
         </div>
 
-        <div class="service-group">
-          <h3 class="service-group__title">Web制作を頼む</h3>
-          <div class="service-group__items">
-            <article class="service">
-              <h4>LP制作</h4>
+        <div class="works">
+          <article class="work">
+            <svg viewBox="0 0 480 240" aria-hidden="true">
+              <rect width="480" height="240" fill="#dcefe2"/>
+              <rect x="92" y="32" width="296" height="240" rx="12" fill="#fff"/>
+              <path d="M92 52V44A12 12 0 0 1 104 32H376A12 12 0 0 1 388 44V52Z" fill="#22543d"/>
+              <g fill="#8fc7a6"><circle cx="106" cy="42" r="3"/><circle cx="116" cy="42" r="3"/><circle cx="126" cy="42" r="3"/></g>
+              <g fill="#22543d"><rect x="112" y="76" width="118" height="12" rx="6"/><rect x="112" y="96" width="88" height="12" rx="6"/></g>
+              <g fill="#c9d8ce"><rect x="112" y="120" width="112" height="6" rx="3"/><rect x="112" y="132" width="84" height="6" rx="3"/></g>
+              <rect x="112" y="152" width="82" height="24" rx="12" fill="#e08a3c"/><rect x="130" y="161" width="46" height="6" rx="3" fill="#fff"/>
+              <rect x="250" y="70" width="118" height="110" rx="10" fill="#bfe0cb"/><path d="M250 156L286 116L314 146L332 130L368 164V170A10 10 0 0 1 358 180H260A10 10 0 0 1 250 170Z" fill="#2f855a"/><circle cx="340" cy="96" r="10" fill="#fff"/>
+              <g fill="#eef5f0"><rect x="112" y="200" width="78" height="60" rx="8"/><rect x="201" y="200" width="78" height="60" rx="8"/><rect x="290" y="200" width="78" height="60" rx="8"/></g>
+              <g fill="#2f855a"><circle cx="151" cy="220" r="8"/><circle cx="240" cy="220" r="8"/><circle cx="329" cy="220" r="8"/></g>
+            </svg>
+            <div class="work__body">
+              <h3>LP制作</h3>
               <p>あなたの強みや価値を言語化し、成果につながるLPを制作します。</p>
-            </article>
-            <article class="service">
-              <h4>イベント・プロジェクト特設サイト</h4>
-              <p>同窓会、社内イベント、期間限定の企画に。散らばりがちな情報を1ページに集めた「デジタル案内状」を、スピーディーかつ低コストで作ります。</p>
-            </article>
-            <a class="btn btn--primary" href="#contact">制作を相談する</a>
-          </div>
+              <p class="work__for"><span>こんなときに</span>商品やサービスの魅力を、1ページで伝えたい</p>
+              <a class="btn btn--outline" href="https://docs.google.com/forms/d/e/1FAIpQLScovr9gF9GAVM6G-5uzWadmtajU0RSeWJ_3-DJhabNzbEhsBA/viewform" target="_blank" rel="noopener noreferrer">LP制作を相談する<span class="visually-hidden">（新しいタブで開きます）</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L18 6M10 6h8v8"/></svg></a>
+            </div>
+          </article>
+          <article class="work">
+            <svg viewBox="0 0 480 240" aria-hidden="true">
+              <rect width="480" height="240" fill="#f6e7d2"/>
+              <g fill="#e9c795"><circle cx="70" cy="62" r="5"/><circle cx="414" cy="92" r="6"/><circle cx="96" cy="176" r="4"/><circle cx="392" cy="190" r="4"/></g>
+              <g fill="#2f855a"><circle cx="112" cy="104" r="4"/><circle cx="376" cy="46" r="5"/></g>
+              <rect x="152" y="24" width="176" height="250" rx="22" fill="#1c3528"/>
+              <rect x="160" y="32" width="160" height="240" rx="15" fill="#fff"/>
+              <path d="M160 122V47A15 15 0 0 1 175 32H305A15 15 0 0 1 320 47V122Q240 142 160 122Z" fill="#22543d"/>
+              <text x="240" y="76" text-anchor="middle" class="mock__small">デジタル案内状</text>
+              <text x="240" y="102" text-anchor="middle" class="mock__title">同窓会のご案内</text>
+              <g class="mock__row"><text x="178" y="163">日時</text><text x="178" y="191">会場</text><text x="178" y="219">内容</text></g>
+              <g fill="#d5e0d8"><rect x="216" y="155" width="86" height="7" rx="3.500"/><rect x="216" y="183" width="68" height="7" rx="3.500"/><rect x="216" y="211" width="78" height="7" rx="3.500"/></g>
+              <g fill="#e9efeb"><rect x="178" y="172" width="124" height="1"/><rect x="178" y="200" width="124" height="1"/></g>
+            </svg>
+            <div class="work__body">
+              <h3>イベント・プロジェクト特設サイト</h3>
+              <p>散らばりがちな情報を1ページに集めた「デジタル案内状」を、スピーディーかつ低コストで作ります。</p>
+              <p class="work__for"><span>こんなときに</span>同窓会、社内イベント、期間限定の企画</p>
+              <a class="btn btn--outline" href="https://docs.google.com/forms/d/e/1FAIpQLScovr9gF9GAVM6G-5uzWadmtajU0RSeWJ_3-DJhabNzbEhsBA/viewform" target="_blank" rel="noopener noreferrer">特設サイトを相談する<span class="visually-hidden">（新しいタブで開きます）</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L18 6M10 6h8v8"/></svg></a>
+            </div>
+          </article>
         </div>
 
-        <div class="service-group">
-          <h3 class="service-group__title">管理シートを使う</h3>
-          <div class="service-group__items">
-            <article class="service">
-              <h4>生活習慣・ルーティン継続シート</h4>
-              <p>習慣化のハードルを極限まで下げて、理想の生活を自動化するための管理シートです。</p>
-              <a class="text-link" href="https://note.com/bonjin_consul/n/n1c3a15361427" target="_blank" rel="noopener noreferrer">noteで詳細を見る<span class="visually-hidden">（新しいタブで開きます）</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L18 6M10 6h8v8"/></svg></a>
-            </article>
-            <article class="service">
-              <h4>お金の人生設計シート<span class="status">準備中</span></h4>
-              <p>将来の不安を数字で可視化し、攻めの家計管理を実現するためのシートです。</p>
-            </article>
+        <div class="first-time">
+          <div class="first-time__head">
+            <h3>はじめての依頼でも、<br>わからないまま進めません。</h3>
+            <div>
+            <p class="worries__title" id="worries-title">こんな方もご相談ください</p>
+            <ul class="worries" aria-labelledby="worries-title">
+              <li>何を依頼すればいいかわからない</li>
+              <li>制作会社への依頼に不安がある</li>
+              <li>知識がなく、一歩踏み出しづらい</li>
+            </ul>
+            </div>
           </div>
+          <ol class="steps">
+            <li><span class="steps__when">作る前</span><h4>認識を合わせます</h4><p>制作前の認識合わせを徹底し、完成後のズレを防ぎます。</p></li>
+            <li><span class="steps__when">制作中</span><h4>途中もお見せします</h4><p>ご希望に応じて制作工程を共有します。理解を深めながら進められます。</p></li>
+            <li><span class="steps__when">完成後</span><h4>経験が次に活きます</h4><p>工程を知ることで知識が積み重なり、次の意思決定や挑戦につながります。</p></li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <section class="wrap section first-time" aria-labelledby="first-title">
-      <div>
-        <h2 id="first-title">はじめての依頼でも、<br>わからないまま進めません。</h2>
-        <ul class="worries">
-          <li>何を依頼すればいいかわからない</li>
-          <li>制作会社への依頼に不安がある</li>
-          <li>知識がなく、一歩踏み出しづらい</li>
-        </ul>
-        <p>そんな方の最初の一歩を、丁寧にサポートします。</p>
-      </div>
-      <dl class="promises">
-        <div>
-          <dt>作る前に、認識を合わせます</dt>
-          <dd>制作前の認識合わせを徹底し、完成後のズレを防ぎます。</dd>
-        </div>
-        <div>
-          <dt>制作の途中もお見せします</dt>
-          <dd>ご希望に応じて制作工程を共有します。理解を深めながら進められます。</dd>
-        </div>
-        <div>
-          <dt>発注が、学びになります</dt>
-          <dd>工程を知ることで知識が積み重なり、次の意思決定や挑戦につながります。</dd>
-        </div>
-      </dl>
-    </section>
-
-    <section class="band" id="about" aria-labelledby="about-title">
-      <div class="wrap section about">
+    <section class="wrap section about" id="about" aria-labelledby="about-title">
         <h2 id="about-title">プロフィール</h2>
         <div>
           <p>慶應義塾大学を卒業後、総合人材サービス企業で約5年間、営業活動と数値管理、組織の立ち上げを経験。現在はITコンサルタントとして勤務しながら、個人でWeb制作と仕組みづくりを支援しています。</p>
           <p>Second Rookie Studioは、異なる領域に挑戦し続ける「二度目のルーキー」という意味を込めた、個人のブランドです。</p>
         </div>
-      </div>
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
@@ -229,7 +253,7 @@
     <nav aria-label="フッター">
       <a href="/pdf-converter/">Image to PDF</a>
       <a href="/invoice-maker/">Invoice Maker</a>
-      <a href="#services">サービス</a>
+      <a href="#services">Web制作</a>
     </nav>
   </footer>
 </body>

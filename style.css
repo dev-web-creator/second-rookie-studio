@@ -46,7 +46,7 @@ h1, h2, h3, h4 {
 }
 
 /* 対応ブラウザでは文節の途中で改行しない */
-h1, h2, h3, h4, p, dt, dd, li, .tool__title, .tool__desc {
+h1, h2, h3, h4, p, dt, dd, li, .tool__title, .tool__desc, .sheet strong, .sheet__desc {
   word-break: auto-phrase;
 }
 
@@ -464,6 +464,7 @@ a {
 }
 
 .tool__go svg,
+.btn svg,
 .text-link svg {
   width: 18px;
   height: 18px;
@@ -474,76 +475,205 @@ a {
   stroke-linejoin: round;
 }
 
-/* ===== サービス ===== */
-.service-group {
+/* ===== 管理シート ===== */
+.sheets {
   display: grid;
-  grid-template-columns: 220px minmax(0, 1fr);
-  gap: 24px 48px;
-  padding-block: 36px;
-  border-top: 1px solid var(--line);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 24px;
+  margin-top: 48px;
 }
 
-.service-group:last-child {
-  padding-bottom: 0;
-}
-
-.service-group__title {
+.sheets__title {
+  grid-column: 1 / -1;
   font-size: 1.2rem;
 }
 
-.service-group__items {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px 40px;
-}
-
-.service-group__items > .btn {
-  justify-self: start;
-}
-
-.service h4 {
+.sheet {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 4px 10px;
-  font-size: 1.08rem;
+  gap: 18px;
+  padding: 22px 24px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 
-.service p {
-  margin-top: 8px;
+a.sheet:hover {
+  border-color: var(--accent);
+  box-shadow: 0 8px 24px #22543d1f;
+}
+
+a.sheet:focus-visible {
+  border-radius: var(--radius);
+}
+
+.sheet--soon {
+  background: transparent;
+  border-style: dashed;
+  border-color: #c3d2c7;
+}
+
+.sheet__icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sheet--soon .sheet__icon {
+  stroke: #8da396;
+}
+
+.sheet strong {
+  margin-right: 10px;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  color: var(--accent-deep);
+}
+
+.sheet__desc {
+  display: block;
+  margin-top: 4px;
   font-size: 0.95rem;
 }
 
+.sheet .text-link {
+  min-height: 0;
+  margin-top: 10px;
+  color: var(--accent);
+}
+
 .status {
+  display: inline-block;
   padding: 2px 10px;
   border-radius: 999px;
-  background: #e9eeea;
+  background: #e1e9e3;
   color: var(--muted);
-  font-family: var(--font-body);
   font-size: 0.78rem;
   font-weight: 500;
+}
+
+.status--sale {
+  background: var(--accent-soft);
+  color: var(--accent-deep);
 }
 
 .text-link {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  min-height: 44px;
-  margin-top: 6px;
   font-weight: 700;
-  text-underline-offset: 4px;
+}
+
+/* ===== Web制作 ===== */
+.works {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.work {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.work > svg {
+  width: 100%;
+  font-family: var(--font-body);
+}
+
+.mock__small {
+  font-size: 10px;
+  fill: #cfe6d8;
+}
+
+.mock__title {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  fill: #fff;
+}
+
+.mock__row {
+  font-size: 11px;
+  font-weight: 700;
+  fill: var(--accent);
+}
+
+.work__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 26px 28px 28px;
+}
+
+.work h3 {
+  font-size: 1.3rem;
+}
+
+.work p {
+  margin-top: 8px;
+}
+
+.work .work__for {
+  width: 100%;
+  margin-block: 18px 24px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: var(--bg);
+  font-size: 0.92rem;
+}
+
+.work__for span {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.work .btn {
+  gap: 6px;
+  margin-top: auto;
 }
 
 /* ===== はじめての方へ ===== */
 .first-time {
+  margin-top: 24px;
+  padding: clamp(28px, 4vw, 44px);
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+
+.first-time__head {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 40px 64px;
-  align-items: start;
+  gap: 20px 40px;
+  align-items: center;
+}
+
+.first-time h3 {
+  font-size: clamp(1.3rem, 2.4vw, 1.6rem);
+}
+
+.worries__title {
+  margin-bottom: 4px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--accent);
 }
 
 .worries {
-  margin-block: 20px;
   padding-left: 1.3em;
 }
 
@@ -551,20 +681,45 @@ a {
   color: var(--accent);
 }
 
-.promises {
+.steps {
   display: grid;
-  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 36px 0 0;
+  padding: 0;
+  list-style: none;
 }
 
-.promises dt {
-  font-family: var(--font-display);
-  font-size: 1.15rem;
+/* 作る前 → 制作中 → 完成後 をつなぐ線 */
+.steps li {
+  position: relative;
+  padding: 24px 28px 0 0;
+  border-top: 2px solid #8fc7a6;
+}
+
+.steps li::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 0;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.steps__when {
+  font-size: 0.88rem;
   font-weight: 700;
-  color: var(--accent-deep);
+  color: var(--accent);
 }
 
-.promises dd {
-  margin-top: 2px;
+.steps h4 {
+  font-size: 1.12rem;
+}
+
+.steps p {
+  margin-top: 4px;
+  font-size: 0.95rem;
 }
 
 /* ===== プロフィール ===== */
@@ -646,8 +801,7 @@ a {
   }
 
   .hero,
-  .service-group,
-  .first-time,
+  .first-time__head,
   .about {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -683,12 +837,13 @@ a {
   }
 
   .tools,
-  .service-group__items {
+  .works,
+  .sheets {
     grid-template-columns: minmax(0, 1fr);
   }
 
   .hero__actions .btn,
-  .service-group__items > .btn,
+  .work .btn,
   .contact__action,
   .contact__action .btn,
   .tool__go {
@@ -696,8 +851,31 @@ a {
     justify-content: center;
   }
 
-  .tool__body {
+  .tool__body,
+  .work__body,
+  .sheet {
     padding: 20px;
+  }
+
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 28px;
+  }
+
+  .steps li {
+    padding: 0 0 24px 26px;
+    border-top: 0;
+    border-left: 2px solid #8fc7a6;
+    margin-left: 7px;
+  }
+
+  .steps li:last-child {
+    padding-bottom: 0;
+  }
+
+  .steps li::before {
+    top: 6px;
+    left: -8px;
   }
 }
 
